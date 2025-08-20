@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stash-it</title>
+    <link rel="stylesheet" href="tailwind.min.css">
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            width: 380px;
+            background-color: #f7fafc;
+        }
+    </style>
+</head>
+<!-- Q29mZmVlPw== -->
+<body class="p-4">
+
+    <div class="flex items-center justify-between pb-3 border-b border-gray-200 mb-3">
+        <h1 class="text-xl font-bold text-gray-800">Stash-it</h1>
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-indigo-600"><path d="m12 14 4-4"/><path d="M3.34 19a10 10 0 1 1 17.32 0"/></svg>
+    </div>
+
+    <div class="grid grid-cols-2 gap-3 mb-4">
+        <button id="stash-current-btn" class="w-full bg-indigo-600 text-white font-semibold py-2 px-4 rounded-lg shadow-md hover:bg-indigo-700 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-opacity-75 transition-colors">
+            Stash Current
+        </button>
+        <button id="stash-all-btn" class="w-full bg-blue-500 text-white font-semibold py-2 px-4 rounded-lg shadow-md hover:bg-blue-600 focus:outline-none focus:ring-2 focus:ring-blue-400 focus:ring-opacity-75 transition-colors">
+            Stash All
+        </button>
+    </div>
+
+    <div id="stashed-tabs-container" class="max-h-96 overflow-y-auto">
+        <ul id="stashed-tabs-list" class="space-y-2">
+            <!-- Stashed tabs will be dynamically added here -->
+            <li id="empty-message" class="text-center text-gray-500 py-4">Your stash is empty!</li>
+        </ul>
+    </div>
+
+    <script src="popup.js"></script>
+</body>
+</html>
+
